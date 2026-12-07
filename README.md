@@ -3,6 +3,8 @@
 **The party plays itself.** A free auto-DJ for desi parties. Pick the languages
 and the vibe, and JALSA plays the best part of every song, mixed on the beat.
 
+### ▶ Try it now: **[jalsadj.vercel.app](https://jalsadj.vercel.app)**
+
 ![JALSA home screen](docs/screenshots/1-home.png)
 
 - 🎤 Every song starts at the good part
@@ -10,7 +12,7 @@ and the vibe, and JALSA plays the best part of every song, mixed on the beat.
 - 📈 5 vibes: Slow → Hype, Hype → Slow, Only bangers, Only slow songs, Party waves
 - 🌍 About 150 songs in Bollywood, Punjabi, English, Tamil/Telugu, Haryanvi and Garba. Add any YouTube song too.
 
-## Run it
+## Run it on your computer
 
 1. Install [Node.js](https://nodejs.org) (the **LTS** version).
 2. Click the green **Code** button above → **Download ZIP**, and unzip it.
