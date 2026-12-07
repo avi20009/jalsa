@@ -1,0 +1,130 @@
+@import "tailwindcss";
+
+@theme {
+  --color-void: #050505;
+  --color-panel: #0e0e11;
+  --color-panel2: #16161b;
+  --color-hot: #ff2e93;
+  --color-ice: #29e7ff;
+  --color-volt: #ffd23f;
+  --color-ink: #050505;
+
+  --font-display: var(--font-shoulders), ui-sans-serif, system-ui;
+  --font-sans: var(--font-grotesk), ui-sans-serif, system-ui;
+}
+
+@keyframes eq {
+  0%,
+  100% {
+    transform: scaleY(0.18);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+@keyframes drift {
+  0%,
+  100% {
+    transform: translate3d(-8%, -4%, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(8%, 6%, 0) scale(1.18);
+  }
+}
+
+@keyframes sweep {
+  from {
+    transform: rotate(-28deg);
+  }
+  to {
+    transform: rotate(28deg);
+  }
+}
+
+@keyframes flash {
+  0% {
+    opacity: 0.55;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+@keyframes beat {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 0.9;
+  }
+  12% {
+    transform: scale(1.06);
+    opacity: 1;
+  }
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+html,
+body {
+  background: var(--color-void);
+  color: #fff;
+}
+
+body {
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: var(--color-hot);
+  color: #000;
+}
+
+.rise {
+  animation: rise 0.45s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
+.glow-hot {
+  text-shadow:
+    0 0 24px rgb(255 46 147 / 0.65),
+    0 0 60px rgb(255 46 147 / 0.3);
+}
+
+.glow-ice {
+  text-shadow:
+    0 0 24px rgb(41 231 255 / 0.6),
+    0 0 60px rgb(41 231 255 / 0.25);
+}
+
+.scrollbar-thin {
+  scrollbar-width: thin;
+  scrollbar-color: rgb(255 255 255 / 0.18) transparent;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}

@@ -1,0 +1,884 @@
+{
+ "295": {
+  "bpm": 89.9,
+  "conf": 0.26,
+  "src": "itunes",
+  "track": "295 / Sidhu Moose Wala"
+ },
+ "kala-chashma": {
+  "bpm": 106,
+  "conf": 0.42,
+  "src": "itunes",
+  "track": "Kala Chashma / Amar Arshi, Badshah, Neha Kakkar, Indeep Bakshi, Prem & Hardeep & Kumaar"
+ },
+ "kar-gayi-chull": {
+  "bpm": 121.95,
+  "conf": 0.17,
+  "src": "itunes",
+  "track": "Kar Gayi Chull / Badshah, Amaal Mallik, Fazilpuria, Sukriti Kakar & Neha Kakkar"
+ },
+ "badtameez-dil": {
+  "bpm": 106,
+  "conf": 0.12,
+  "src": "itunes",
+  "track": "Badtameez Dil (From \"Yeh Jawaani Hai Deewani\") / Benny Dayal & Shefali Alvares"
+ },
+ "london-thumakda": {
+  "bpm": 139.7,
+  "conf": 0.4,
+  "src": "itunes",
+  "track": "London Thumakda / Labh Janjua, Sonu Kakkar & Neha Kakkar"
+ },
+ "gallan-goodiyaan": {
+  "bpm": 120.15,
+  "conf": 0.44,
+  "src": "itunes",
+  "track": "Gallan Goodiyaan (From \"Dil Dhadakne Do\") / Yashita Sharma, Manish Kumar Tipu, Farhan Akht"
+ },
+ "nashe-si-chadh-gayi": {
+  "bpm": 129.2,
+  "conf": 0,
+  "src": "itunes",
+  "track": "Nashe Si Chadh Gayi (From \"Befikre\") / Arijit Singh"
+ },
+ "abhi-toh-party": {
+  "bpm": 130,
+  "conf": 0.39,
+  "src": "itunes",
+  "track": "Abhi Toh Party Shuru Hui Hai / Badshah & Aastha"
+ },
+ "what-jhumka": {
+  "bpm": 107.95,
+  "conf": 0.41,
+  "src": "itunes",
+  "track": "What Jhumka ? / Pritam, Arijit Singh, Jonita Gandhi, Ranveer Singh & Amitabh Bhattacharya"
+ },
+ "jhoome-jo-pathaan": {
+  "bpm": 104.95,
+  "conf": 0.29,
+  "src": "itunes",
+  "track": "Jhoome Jo Pathaan / Vishal & Shekhar, Arijit Singh, Sukriti Kakar, Vishal Dadlani & Shekha"
+ },
+ "besharam-rang": {
+  "bpm": 116.1,
+  "conf": 0.45,
+  "src": "itunes",
+  "track": "Besharam Rang (From \"Pathaan\") / Vishal & Shekhar, Shilpa Rao, Caralisa Monteiro, Vishal D"
+ },
+ "zinda-banda": {
+  "bpm": 149.8,
+  "conf": 0.61,
+  "src": "itunes",
+  "track": "Zinda Banda (From \"Jawan\") / Anirudh Ravichander & Irshad Kamil"
+ },
+ "dilbar": {
+  "bpm": 103.9,
+  "conf": 0.17,
+  "src": "itunes",
+  "track": "Dilbar (From \"Satyameva Jayate\") / Neha Kakkar, Dhvani Bhanusali & Ikka"
+ },
+ "o-saki-saki": {
+  "bpm": 107.95,
+  "conf": 0.25,
+  "src": "itunes",
+  "track": "O Saki Saki / Neha Kakkar, Tulsi Kumar & B. Praak"
+ },
+ "aankh-marey": {
+  "bpm": 130,
+  "conf": 0.37,
+  "src": "itunes",
+  "track": "Aankh Marey (From \"Simmba\") / Neha Kakkar, Mika Singh & Kumar Sanu"
+ },
+ "swag-se-swagat": {
+  "bpm": 106,
+  "conf": 0.23,
+  "src": "itunes",
+  "track": "Swag Se Swagat (From \"Tiger Zinda Hai\") / Neha Bhasin & Vishal Dadlani"
+ },
+ "ghungroo": {
+  "bpm": 118.1,
+  "conf": 0.43,
+  "src": "itunes",
+  "track": "Ghungroo (From \"War\") / Arijit Singh, Shilpa Rao & Vishal & Shekhar"
+ },
+ "malhari": {
+  "bpm": 153.15,
+  "conf": 0.29,
+  "src": "itunes",
+  "track": "Malhari / Sanjay Leela Bhansali, Vishal Dadlani & Prashant Ingole"
+ },
+ "kamariya-stree": {
+  "bpm": 97.05,
+  "conf": 0.29,
+  "src": "itunes",
+  "track": "Kamariya (From \"Stree\") / Aastha Gill, Sachin Sanghvi, Jigar Saraiya & Divya Kumar"
+ },
+ "sheher-ki-ladki": {
+  "bpm": 99.9,
+  "conf": 0.03,
+  "src": "itunes",
+  "track": "Sheher Ki Ladki (From \"Khandaani Shafakhana\") / Badshah, Tulsi Kumar, Abhijeet & Chandra D"
+ },
+ "dj-waley-babu": {
+  "bpm": 109.95,
+  "conf": 0.52,
+  "src": "itunes",
+  "track": "Dj Waley Babu (feat. Aastha Gill) / Badshah"
+ },
+ "genda-phool": {
+  "bpm": 117.1,
+  "conf": 0.6,
+  "src": "itunes",
+  "track": "Genda Phool (feat. Payal Dev) / Badshah"
+ },
+ "coca-cola-tu": {
+  "bpm": 97.05,
+  "conf": 0.19,
+  "src": "itunes",
+  "track": "Coca Cola Tu (feat. Young Desi) / Tony Kakkar"
+ },
+ "desi-girl": {
+  "bpm": 136,
+  "conf": 0.34,
+  "src": "itunes",
+  "track": "Desi Girl / Vishal & Shekhar, Shankar Mahadevan, Sunidhi Chauhan & Vishal Dadlani"
+ },
+ "sheila-ki-jawani": {
+  "bpm": 101.05,
+  "conf": 0.35,
+  "src": "itunes",
+  "track": "Sheila Ki Jawani (From \"Tees Maar Khan\") / Sunidhi Chauhan & Vishal Dadlani"
+ },
+ "chammak-challo": {
+  "bpm": 134.2,
+  "conf": 0.34,
+  "src": "itunes",
+  "track": "Chammak Challo / Akon & Hamsika Iyer"
+ },
+ "tune-maari-entriyaan": {
+  "bpm": 126.8,
+  "conf": 0.56,
+  "src": "itunes",
+  "track": "Tune Maari Entriyaan (From \"Gunday\") / Bappi Lahiri, KK, Neeti Mohan & Vishal Dadlani"
+ },
+ "balam-pichkari": {
+  "bpm": 120.15,
+  "conf": 0.43,
+  "src": "itunes",
+  "track": "Balam Pichkari / Pritam, Vishal Dadlani & Shalmali Kholgade"
+ },
+ "dilliwaali-girlfriend": {
+  "bpm": 137.8,
+  "conf": 0.37,
+  "src": "itunes",
+  "track": "Dilliwaali Girlfriend (From \"Yeh Jawaani Hai Deewani\") / Arijit Singh & Sunidhi Chauhan"
+ },
+ "ude-dil-befikre": {
+  "bpm": 107.1,
+  "conf": 0.39,
+  "src": "itunes",
+  "track": "Ude Dil Befikre (From \"Befikre\") / Benny Dayal"
+ },
+ "nachde-ne-saare": {
+  "bpm": 128,
+  "conf": 0.49,
+  "src": "itunes",
+  "track": "Nachde Ne Saare by DJ Ganesh / Jasleen Royal, Harshdeep Kaur & Siddharth Mahadevan"
+ },
+ "chaiyya-chaiyya": {
+  "bpm": 89.9,
+  "conf": 0.36,
+  "src": "itunes",
+  "track": "Chaiyya Chaiyya (From \"Dil Se\") / Sukhwinder Singh & Sapna Awasthi"
+ },
+ "ek-do-teen": {
+  "bpm": 132.5,
+  "conf": 0.34,
+  "src": "itunes",
+  "track": "Ek Do Teen / Laxmikant-Pyarelal & Alka Yagnik"
+ },
+ "tamma-tamma": {
+  "bpm": 122.3,
+  "conf": 0.27,
+  "src": "itunes",
+  "track": "Tamma Tamma Loge (With Super Jhankar Beat) / Bappi Lahiri & Anuradha Paudwal"
+ },
+ "chura-ke-dil-mera": {
+  "bpm": 123.05,
+  "conf": 0.26,
+  "src": "itunes",
+  "track": "Chura Ke Dil Mera / Kumar Sanu & Alka Yagnik"
+ },
+ "koi-mil-gaya": {
+  "bpm": 136,
+  "conf": 0.33,
+  "src": "itunes",
+  "track": "Koi Mil Gaya / Jatin-Lalit, Kavita Krishnamurthy, Udit Narayan & Alka Yagnik"
+ },
+ "yeh-ladka-hai-allah": {
+  "bpm": 104.1,
+  "conf": 0.25,
+  "src": "itunes",
+  "track": "Yeh Ladka Hai Allah / Jatin-Lalit, Udit Narayan & Alka Yagnik"
+ },
+ "its-the-time-to-disco": {
+  "bpm": 132.1,
+  "conf": 0.48,
+  "src": "itunes",
+  "track": "It's the Time to Disco / Vasubdhara Das / Kay Kay / Shaan / Loy Mendonsa"
+ },
+ "dard-e-disco": {
+  "bpm": 107.1,
+  "conf": 0.32,
+  "src": "itunes",
+  "track": "Dard - E - Disco (From \"Om Shanti Om\") / Sukhwinder Singh, Marianne, Nisha & Caralisa"
+ },
+ "bole-chudiyan": {
+  "bpm": 97.25,
+  "conf": 0.23,
+  "src": "itunes",
+  "track": "Bole Chudiyan / Amit Kumar, Jatin-Lalit, Sonu Nigam, Alka Yagnik, Udit Narayan & Kavita Kr"
+ },
+ "mehndi-laga-ke-rakhna": {
+  "bpm": 98.2,
+  "conf": 0.38,
+  "src": "itunes",
+  "track": "Mehndi Laga Ke Rakhna (Jhankar Beats) / Gulshan Jhankar Studio, Udit Narayan & Lata Manges"
+ },
+ "kesariya": {
+  "bpm": 99.9,
+  "conf": 0.38,
+  "src": "itunes",
+  "track": "Kesariya (Dance Mix) [From \"Brahmastra\"] / Pritam, Shashwat Singh, Antara Mitra, Arijit Si"
+ },
+ "apna-bana-le": {
+  "bpm": 93.75,
+  "conf": 0.28,
+  "src": "itunes",
+  "track": "Apna Bana Le - Arijit Singh Vocals Only / Arijit Singh, Sachin-Jigar & Amitabh Bhattachary"
+ },
+ "raataan-lambiyan": {
+  "bpm": 89.9,
+  "conf": 0.49,
+  "src": "itunes",
+  "track": "Raataan Lambiyan (Synthwave) / Prince Maurya, Tanishk Bagchi, Jubin Nautiyal & Asees Kaur"
+ },
+ "chaleya": {
+  "bpm": 95.05,
+  "conf": 0.31,
+  "src": "itunes",
+  "track": "Chaleya (From \"Jawan\") / Anirudh Ravichander, Arijit Singh, Shilpa Rao & Kumaar"
+ },
+ "tum-hi-ho": {
+  "bpm": 94,
+  "conf": 0.18,
+  "src": "itunes",
+  "track": "Tum Hi Ho / Mithoon & Arijit Singh"
+ },
+ "hawayein": {
+  "bpm": 126.05,
+  "conf": 0.56,
+  "src": "itunes",
+  "track": "Hawayein (From \"Jab Harry Met Sejal\") / Pritam & Arijit Singh"
+ },
+ "phir-aur-kya-chahiye": {
+  "bpm": 99.9,
+  "conf": 0.43,
+  "src": "itunes",
+  "track": "Phir Aur Kya Chahiye (Afro Mix) / Arijit Singh, Sachin-Jigar & Amitabh Bhattacharya"
+ },
+ "tere-vaaste": {
+  "bpm": 109.95,
+  "conf": 0.37,
+  "src": "itunes",
+  "track": "Tere Vaaste / Varun Jain, Altamash Faridi & Amitabh Bhattacharya"
+ },
+ "heeriye": {
+  "bpm": 104.95,
+  "conf": 0.29,
+  "src": "itunes",
+  "track": "Heeriye / Jasleen Royal & Arijit Singh"
+ },
+ "kun-faya-kun": {
+  "bpm": 115.8,
+  "conf": 0.05,
+  "src": "itunes",
+  "track": "Kun Faya Kun / A.R. Rahman, Javed Ali & Mohit Chauhan"
+ },
+ "arziyan": {
+  "bpm": 93.3,
+  "conf": 0.54,
+  "src": "itunes",
+  "track": "Arziyan (From \"Delhi-6\") / Javed Ali & Kailash Kher"
+ },
+ "bulleya": {
+  "bpm": 86.9,
+  "conf": 0.36,
+  "src": "itunes",
+  "track": "Bulleya / Pritam, Amit Mishra & Shilpa Rao"
+ },
+ "apna-time-aayega": {
+  "bpm": 95,
+  "conf": 0,
+  "src": "itunes",
+  "track": "Apna Time Aayega / Ranveer Singh, Dub Sharma & DIVINE"
+ },
+ "mere-gully-mein": {
+  "bpm": 107.95,
+  "conf": 0.37,
+  "src": "itunes",
+  "track": "Mere Gully Mein (feat. Naezy) / DIVINE"
+ },
+ "mirchi": {
+  "bpm": 130,
+  "conf": 0.42,
+  "src": "itunes",
+  "track": "Mirchi (feat. MC Altaf, Stylo G & Phenom) / DIVINE"
+ },
+ "tauba-tauba": {
+  "bpm": 95,
+  "conf": 0.45,
+  "src": "itunes",
+  "track": "Tauba Tauba (From \"Bad Newz\") / Karan Aujla"
+ },
+ "softly": {
+  "bpm": 93.1,
+  "conf": 0.36,
+  "src": "itunes",
+  "track": "Softly / Karan Aujla & Ikky"
+ },
+ "admirin-you": {
+  "bpm": 95.95,
+  "conf": 0.32,
+  "src": "itunes",
+  "track": "Admirin' You (feat. Preston Pablo) / Karan Aujla & Ikky"
+ },
+ "wavy": {
+  "bpm": 89.9,
+  "conf": 0.41,
+  "src": "itunes",
+  "track": "Wavy / Karan Aujla & Jay Trak"
+ },
+ "brown-munde": {
+  "bpm": 99.9,
+  "conf": 0.27,
+  "src": "itunes",
+  "track": "Brown Munde / Gurinder Gill"
+ },
+ "excuses": {
+  "bpm": 95,
+  "conf": 0.36,
+  "src": "itunes",
+  "track": "Excuses / AP Dhillon, Gurinder Gill & Intense"
+ },
+ "insane": {
+  "bpm": 98.95,
+  "conf": 0.05,
+  "src": "itunes",
+  "track": "Insane / AP Dhillon, Shinda Kahlon, Gurinder Gill & Gminxr"
+ },
+ "with-you": {
+  "bpm": 117.1,
+  "conf": 0.45,
+  "src": "itunes",
+  "track": "With You / AP Dhillon"
+ },
+ "lover-diljit": {
+  "bpm": 120.15,
+  "conf": 0.61,
+  "src": "itunes",
+  "track": "Lover / Diljit Dosanjh"
+ },
+ "goat-diljit": {
+  "bpm": 87.95,
+  "conf": 0.27,
+  "src": "itunes",
+  "track": "G.O.A.T. / Diljit Dosanjh"
+ },
+ "born-to-shine": {
+  "bpm": 89.9,
+  "conf": 0.33,
+  "src": "itunes",
+  "track": "Born to Shine / Diljit Dosanjh"
+ },
+ "naina-crew": {
+  "bpm": 97.05,
+  "conf": 0.32,
+  "src": "itunes",
+  "track": "Naina (From \"Crew\") / Diljit Dosanjh, Badshah & Raj Ranjodh"
+ },
+ "proper-patola": {
+  "bpm": 147.65,
+  "conf": 0.5,
+  "src": "itunes",
+  "track": "Proper Patola (feat. Badshah) / Diljit Dosanjh"
+ },
+ "do-you-know": {
+  "bpm": 84.9,
+  "conf": 0.22,
+  "src": "itunes",
+  "track": "Do You Know / Diljit Dosanjh"
+ },
+ "patiala-peg": {
+  "bpm": 87.95,
+  "conf": 0.27,
+  "src": "itunes",
+  "track": "Patiala Peg / Diljit Dosanjh"
+ },
+ "laembadgini": {
+  "bpm": 164.05,
+  "conf": 0.65,
+  "src": "itunes",
+  "track": "Laembadgini / Diljit Dosanjh"
+ },
+ "lahore": {
+  "bpm": 95.05,
+  "conf": 0.18,
+  "src": "itunes",
+  "track": "Lagdi Lahore Di (From \"Street Dancer 3D\") / Guru Randhawa, Tulsi Kumar & Sachin-Jigar"
+ },
+ "high-rated-gabru": {
+  "bpm": 92.1,
+  "conf": 0.2,
+  "src": "itunes",
+  "track": "High Rated Gabru (From \"High Rated Gabru\") / Guru Randhawa"
+ },
+ "suit-suit": {
+  "bpm": 97.95,
+  "conf": 0.12,
+  "src": "itunes",
+  "track": "Suit Suit (feat. Arjun) [From \"Hindi Medium\"] / Guru Randhawa"
+ },
+ "made-in-india": {
+  "bpm": 99.9,
+  "conf": 0.01,
+  "src": "itunes",
+  "track": "Made In India / Guru Randhawa"
+ },
+ "lamberghini": {
+  "bpm": 103.9,
+  "conf": 0.41,
+  "src": "itunes",
+  "track": "Lamberghini (feat. Ragini) / The Doorbeen"
+ },
+ "naah": {
+  "bpm": 99.9,
+  "conf": 0.1,
+  "src": "itunes",
+  "track": "Naah / Harrdy Sandhu"
+ },
+ "bijlee-bijlee": {
+  "bpm": 99.9,
+  "conf": 0.39,
+  "src": "itunes",
+  "track": "Bijlee Bijlee / Harrdy Sandhu"
+ },
+ "kya-baat-ay": {
+  "bpm": 89.9,
+  "conf": 0.19,
+  "src": "itunes",
+  "track": "Kya Baat Ay / Harrdy Sandhu"
+ },
+ "illegal-weapon": {
+  "bpm": 93.95,
+  "conf": 0.2,
+  "src": "itunes",
+  "track": "Illegal Weapon (feat. Jasmine Sandlas) / Garry Sandhu"
+ },
+ "daru-badnaam": {
+  "bpm": 89.9,
+  "conf": 0.04,
+  "src": "itunes",
+  "track": "Daru Badnaam (feat. Pratik Studio) / Param Singh & Kamal Kahlon"
+ },
+ "pasoori": {
+  "bpm": 92.05,
+  "conf": 0.15,
+  "src": "itunes",
+  "track": "Pasoori / Shae Gill & Ali Sethi"
+ },
+ "mundian-to-bach-ke": {
+  "bpm": 98,
+  "conf": 0.27,
+  "src": "itunes",
+  "track": "Mundian to Bach Ke / Panjabi MC"
+ },
+ "tunak-tunak-tun": {
+  "bpm": 149.8,
+  "conf": 0.25,
+  "src": "itunes",
+  "track": "Tunak Tunak Tun / Daler Mehndi"
+ },
+ "bolo-ta-ra-ra": {
+  "bpm": 144.6,
+  "conf": 0.43,
+  "src": "itunes",
+  "track": "Bolo Ta Ra Ra / Daler Mehndi"
+ },
+ "gur-nalo-ishq-mitha": {
+  "bpm": 99.9,
+  "conf": 0.25,
+  "src": "itunes",
+  "track": "Gur Nalo Ishq Mitha - The Yoyo Remake / Yo Yo Honey Singh & Malkit Singh"
+ },
+ "morni-banke": {
+  "bpm": 95,
+  "conf": 0.31,
+  "src": "itunes",
+  "track": "Morni Banke (From \"Badhaai Ho\") / Guru Randhawa & Neha Kakkar"
+ },
+ "so-high": {
+  "bpm": 89.9,
+  "conf": 0.26,
+  "src": "itunes",
+  "track": "So High / Sidhu Moose Wala"
+ },
+ "cheques": {
+  "bpm": 89.9,
+  "conf": 0.23,
+  "src": "itunes",
+  "track": "Cheques / Shubh"
+ },
+ "blinding-lights": {
+  "bpm": 85.45,
+  "conf": 0.24,
+  "src": "itunes",
+  "track": "Blinding Lights / The Weeknd"
+ },
+ "levitating": {
+  "bpm": 102.85,
+  "conf": 0.36,
+  "src": "itunes",
+  "track": "Levitating / Dua Lipa"
+ },
+ "dont-start-now": {
+  "bpm": 123.8,
+  "conf": 0.54,
+  "src": "itunes",
+  "track": "Don't Start Now / Dua Lipa"
+ },
+ "uptown-funk": {
+  "bpm": 114.85,
+  "conf": 0.51,
+  "src": "itunes",
+  "track": "Uptown Funk (feat. Bruno Mars) / Mark Ronson"
+ },
+ "shape-of-you": {
+  "bpm": 95.95,
+  "conf": 0.28,
+  "src": "itunes",
+  "track": "Shape of You / Ed Sheeran"
+ },
+ "despacito": {
+  "bpm": 89.1,
+  "conf": 0.07,
+  "src": "itunes",
+  "track": "Despacito / Luis Fonsi & Daddy Yankee"
+ },
+ "cant-stop-the-feeling": {
+  "bpm": 112.95,
+  "conf": 0.39,
+  "src": "itunes",
+  "track": "CAN'T STOP THE FEELING! / Justin Timberlake"
+ },
+ "sorry-bieber": {
+  "bpm": 99.9,
+  "conf": 0.11,
+  "src": "itunes",
+  "track": "Sorry / Justin Bieber"
+ },
+ "calm-down": {
+  "bpm": 107.1,
+  "conf": 0.17,
+  "src": "itunes",
+  "track": "Calm Down / Rema & Selena Gomez"
+ },
+ "as-it-was": {
+  "bpm": 173.75,
+  "conf": 0.4,
+  "src": "itunes",
+  "track": "As It Was / Harry Styles"
+ },
+ "espresso": {
+  "bpm": 103.9,
+  "conf": 0.44,
+  "src": "itunes",
+  "track": "Espresso / Sabrina Carpenter"
+ },
+ "starboy": {
+  "bpm": 93.1,
+  "conf": 0.15,
+  "src": "itunes",
+  "track": "Starboy (feat. Daft Punk) / The Weeknd"
+ },
+ "one-dance": {
+  "bpm": 103.9,
+  "conf": 0.21,
+  "src": "itunes",
+  "track": "One Dance (feat. Wizkid & Kyla) / Drake"
+ },
+ "gods-plan": {
+  "bpm": 154.25,
+  "conf": 0.51,
+  "src": "itunes",
+  "track": "God's Plan / Drake"
+ },
+ "sicko-mode": {
+  "bpm": 103.35,
+  "conf": 0.33,
+  "src": "itunes",
+  "track": "SICKO MODE / Travis Scott"
+ },
+ "humble": {
+  "bpm": 149.8,
+  "conf": 0.48,
+  "src": "itunes",
+  "track": "HUMBLE. / Kendrick Lamar"
+ },
+ "lean-on": {
+  "bpm": 97.95,
+  "conf": 0.3,
+  "src": "itunes",
+  "track": "Lean On (feat. MØ) / Major Lazer & DJ Snake"
+ },
+ "faded": {
+  "bpm": 89.9,
+  "conf": 0.4,
+  "src": "itunes",
+  "track": "Faded / Alan Walker"
+ },
+ "titanium": {
+  "bpm": 126.05,
+  "conf": 0.47,
+  "src": "itunes",
+  "track": "Titanium (feat. Sia) / David Guetta"
+ },
+ "animals": {
+  "bpm": 128,
+  "conf": 0.27,
+  "src": "itunes",
+  "track": "Animals (Radio Edit) / Martin Garrix"
+ },
+ "wake-me-up": {
+  "bpm": 93.1,
+  "conf": 0.31,
+  "src": "itunes",
+  "track": "Wake Me Up (Reggae Mix) / Avicii"
+ },
+ "levels": {
+  "bpm": 126.05,
+  "conf": 0.51,
+  "src": "itunes",
+  "track": "Levels (Radio Edit) / Avicii"
+ },
+ "yeah-usher": {
+  "bpm": 104.95,
+  "conf": 0.4,
+  "src": "itunes",
+  "track": "Yeah! (feat. Lil Jon & Ludacris) / USHER"
+ },
+ "in-da-club": {
+  "bpm": 89.9,
+  "conf": 0.39,
+  "src": "itunes",
+  "track": "In da Club / 50 Cent"
+ },
+ "party-rock-anthem": {
+  "bpm": 130,
+  "conf": 0.03,
+  "src": "itunes",
+  "track": "Party Rock Anthem (feat. Lauren Bennett & GoonRock) / LMFAO"
+ },
+ "hips-dont-lie": {
+  "bpm": 99.9,
+  "conf": 0.09,
+  "src": "itunes",
+  "track": "Hips Don't Lie (featuring Wyclef Jean) [En Español] / Shakira"
+ },
+ "mr-brightside": {
+  "bpm": 147.65,
+  "conf": 0.49,
+  "src": "itunes",
+  "track": "Mr. Brightside / The Killers"
+ },
+ "naatu-naatu": {
+  "bpm": 160.25,
+  "conf": 0.39,
+  "src": "itunes",
+  "track": "Naatu Naatu (From \"RRR\") / Rahul Sipligunj, Kaala Bhairava & M.M. Keeravani"
+ },
+ "arabic-kuthu": {
+  "bpm": 123.8,
+  "conf": 0.61,
+  "src": "itunes",
+  "track": "Arabic Kuthu (From \"Beast\") / Anirudh Ravichander & Jonita Gandhi"
+ },
+ "vaathi-coming": {
+  "bpm": 82.55,
+  "conf": 0.3,
+  "src": "itunes",
+  "track": "Vaathi Coming (From \"Master\") / Anirudh Ravichander & Gana Balachandar"
+ },
+ "rowdy-baby": {
+  "bpm": 118.1,
+  "conf": 0.5,
+  "src": "itunes",
+  "track": "Rowdy Baby / Dhanush & M. M. Manasi"
+ },
+ "why-this-kolaveri": {
+  "bpm": 70,
+  "conf": 0.17,
+  "src": "itunes",
+  "track": "Why This Kolaveri Di - 3 / Anirudh Ravichander & Dhanush"
+ },
+ "kaavaalaa": {
+  "bpm": 132.1,
+  "conf": 0.59,
+  "src": "itunes",
+  "track": "Kaavaalaa (From \"Jailer\") / Shilpa Rao, Anirudh Ravichander & Arunraja Kamaraj"
+ },
+ "ranjithame": {
+  "bpm": 124.9,
+  "conf": 0.45,
+  "src": "itunes",
+  "track": "Ranjithame (From \"Varisu\") / Vijay, M.M. Manasi, S.S. Thaman & Vivek"
+ },
+ "hukum": {
+  "bpm": 102.05,
+  "conf": 0.31,
+  "src": "itunes",
+  "track": "Hukum - Thalaivar Alappara (From \"Jailer\") / Anirudh Ravichander & Super Subu"
+ },
+ "jimikki-kammal": {
+  "bpm": 120.15,
+  "conf": 0.55,
+  "src": "itunes",
+  "track": "Jimikki Kammal (Onam Dance) / Shaan Rahman, Vineeth Sreenivasan & Renjith Unni"
+ },
+ "oo-antava": {
+  "bpm": 128,
+  "conf": 0.37,
+  "src": "itunes",
+  "track": "Oo Antava Oo Oo Antava / Indravathi Chauhan"
+ },
+ "saami-saami": {
+  "bpm": 139.7,
+  "conf": 0.64,
+  "src": "itunes",
+  "track": "Saami Saami (From \"Pushpa - The Rise Part - 01\") / Mounika Yadav & Devi Sri Prasad"
+ },
+ "ramuloo-ramulaa": {
+  "bpm": 124.9,
+  "conf": 0.57,
+  "src": "itunes",
+  "track": "Ramuloo Ramulaa / Anurag Kulkarni & Mangli"
+ },
+ "srivalli": {
+  "bpm": 107.1,
+  "conf": 0.22,
+  "src": "itunes",
+  "track": "Srivalli / Sid Sriram"
+ },
+ "inkem-inkem": {
+  "bpm": 136.9,
+  "conf": 0.45,
+  "src": "itunes",
+  "track": "Inkem Inkem Inkem Kaavaale (From \"Geetha Govindam\") / Sid Sriram"
+ },
+ "52-gaj-ka-daman": {
+  "bpm": 109.95,
+  "conf": 0.36,
+  "src": "itunes",
+  "track": "52 Gaj Ka Daman / Renuka Panwar & Aman Jaji"
+ },
+ "chatak-matak": {
+  "bpm": 97.95,
+  "conf": 0.27,
+  "src": "itunes",
+  "track": "Chatak Matak / Renuka Panwar"
+ },
+ "lollipop-lagelu": {
+  "bpm": 135.1,
+  "conf": 0.21,
+  "src": "itunes",
+  "track": "Lollipop Lagelu 2 / Pawan Singh & Priyanka Singh"
+ },
+ "gajban": {
+  "bpm": 92.05,
+  "conf": 0.3,
+  "src": "itunes",
+  "track": "Gajban (feat. Sapna Choudhary) / Vishvajeet Choudhary"
+ },
+ "chogada": {
+  "bpm": 120.9,
+  "conf": 0.65,
+  "src": "itunes",
+  "track": "Chogada (From \"Loveyatri\") / Darshan Raval, Asees Kaur & Lijo George-Dj Chetas"
+ },
+ "dholida": {
+  "bpm": 73.55,
+  "conf": 0.39,
+  "src": "itunes",
+  "track": "Dholida (From \"Gangubai Kathiawadi\") / Janhvi Shrimankar, Shail Hada, Dipti, Pragati, Ruch"
+ },
+ "nagada-sang-dhol": {
+  "bpm": 75.45,
+  "conf": 0.29,
+  "src": "itunes",
+  "track": "Nagada Sang Dhol / Sanjay Leela Bhansali, Shreya Ghoshal, Osman Mir & Siddharth-Garima"
+ },
+ "udi-udi-jaye": {
+  "bpm": 124.9,
+  "conf": 0.6,
+  "src": "itunes",
+  "track": "Udi Udi Jaye / Sukhwinder Singh, Bhoomi Trivedi & Karsan Sagathia"
+ },
+ "dhol-baaje": {
+  "bpm": 136,
+  "conf": 0.51,
+  "src": "itunes",
+  "track": "Dholi Taro Dhol Baaje / Kavita Krishnamurthy, Vinod Rathod & Karsan Sargathia"
+ },
+ "shubhaarambh": {
+  "bpm": 114.85,
+  "conf": 0.35,
+  "src": "itunes",
+  "track": "Shubhaarambh / Amit Trivedi, Shruti Pathak & Divya Kumar"
+ },
+ "kamariya-mitron": {
+  "bpm": 124.9,
+  "conf": 0.5,
+  "src": "itunes",
+  "track": "Kamariya / Lijo George, DJ Chetas & Darshan Raval"
+ },
+ "sanedo": {
+  "bpm": 73.55,
+  "conf": 0.46,
+  "src": "itunes",
+  "track": "Sanedo (From \"Made in China\") / Sachin-Jigar, Mika Singh, Nikhita Gandhi & Benny Dayal"
+ },
+ "3-peg": {
+  "bpm": 168.05,
+  "conf": 0.63,
+  "src": "deezer",
+  "track": "3 Peg / Sharry Mann"
+ },
+ "elevated": {
+  "bpm": 93.1,
+  "conf": 0.47,
+  "src": "deezer",
+  "track": "Elevated / Shubh"
+ },
+ "we-rollin": {
+  "bpm": 85.05,
+  "conf": 0.28,
+  "src": "deezer",
+  "track": "We Rollin / Shubh"
+ },
+ "bahu-kale-ki": {
+  "bpm": 135.1,
+  "conf": 0.24,
+  "src": "deezer",
+  "track": "Bahu Kale Ki / Ajay Hooda"
+ }
+}
