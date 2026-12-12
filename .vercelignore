@@ -1,3 +1,0 @@
-# Never upload local secrets
-.env*
-!.env.example
