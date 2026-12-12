@@ -7,7 +7,7 @@ import { pickPeak } from "@/lib/peak";
 import { isPlayable, toCue } from "@/lib/store";
 import type { SetAnswers, Song } from "@/lib/types";
 import { EnergyArc } from "./EnergyArc";
-import { EnergyBars, GhostButton, Glow, Heading, Label, PrimaryButton } from "./ui";
+import { Cover, EnergyBars, GhostButton, GridBackdrop, Heading, Kicker, Label, PrimaryButton } from "./ui";
 
 export function SetPreview({
   answers,
@@ -51,111 +51,145 @@ export function SetPreview({
     onChange(next);
   };
 
+  const vibeLabel = VIBES.find((v) => v.id === answers.vibe)?.label ?? "";
+  const startDisabled = playable.length === 0 || (busy && resolving!.done < Math.min(2, resolving!.total));
+
   return (
-    <div className="relative min-h-screen bg-void">
-      <Glow intensity={0.5} />
-      <div className="relative z-10 mx-auto w-full max-w-6xl px-5 pb-44 pt-6 md:px-10">
-        <header className="flex flex-wrap items-center justify-between gap-3">
-          <button onClick={onBack} className="font-display text-2xl font-extrabold uppercase text-white/50 hover:text-white">
+    <div className="relative min-h-screen">
+      <GridBackdrop />
+      <header className="relative z-10 border-b border-line">
+        <div className="mx-auto flex h-16 w-full max-w-6xl items-center justify-between gap-3 px-5 md:px-10">
+          <button onClick={onBack} className="font-mono text-[11px] font-medium uppercase tracking-[0.08em] text-mute transition hover:text-fg">
             ← Change answers
           </button>
           <div className="flex gap-2">
             <GhostButton onClick={onAdd}>＋ Add song</GhostButton>
             <GhostButton onClick={onRebuild}>↻ Reshuffle</GhostButton>
           </div>
-        </header>
+        </div>
+      </header>
 
-        <div className="rise mt-10">
-          <Heading>Tonight&apos;s set</Heading>
-          <div className="mt-6 flex flex-wrap gap-x-10 gap-y-3">
-            <Stat value={String(playable.length)} label="songs" />
-            <Stat value={`~${minutes}`} label="minutes" />
-            <Stat value={`${tuned}`} label="chorus-mapped" accent />
-            <Stat value={VIBES.find((v) => v.id === answers.vibe)?.label ?? ""} label="vibe" />
+      <div className="relative z-10 mx-auto w-full max-w-6xl px-5 pb-36 pt-10 md:px-10 md:pt-14">
+        <div className="rise">
+          <Kicker>Ready to play</Kicker>
+          <Heading className="mt-5">Tonight&apos;s set.</Heading>
+
+          <div className="mt-8 grid grid-cols-2 overflow-hidden rounded-md border border-line bg-panel sm:grid-cols-4">
+            <Stat value={String(playable.length)} label="Songs" />
+            <Stat value={`~${minutes}`} label="Minutes" />
+            <Stat value={String(tuned)} label="Chorus-mapped" accent />
+            <Stat value={vibeLabel} label="Vibe" small />
           </div>
 
-          <div className="mt-8 rounded-[22px] border-2 border-white/10 bg-panel p-5">
-            <Label className="mb-3">Energy plan</Label>
+          <div className="mt-3 rounded-md border border-line bg-panel p-4 md:p-5">
+            <div className="mb-3 flex flex-wrap items-center justify-between gap-3">
+              <Label>Energy plan</Label>
+              <div className="flex flex-wrap gap-3">
+                {[...new Set(songs.map((s) => s.lang))].map((id) => (
+                  <span key={id} className="flex items-center gap-1.5 font-mono text-[10px] font-medium uppercase tracking-[0.06em] text-mute">
+                    <span className="h-1.5 w-1.5 rounded-[1px]" style={{ background: LANG_BY_ID[id]?.color }} />
+                    {LANG_BY_ID[id]?.label.split(" /")[0]}
+                  </span>
+                ))}
+              </div>
+            </div>
             <EnergyArc vibe={answers.vibe} crowd={answers.crowd} songs={songs} height={130} />
           </div>
 
           {busy && (
-            <div className="mt-5 flex items-center gap-3 rounded-2xl border-2 border-ice/40 bg-ice/10 px-5 py-4 text-lg font-bold text-ice">
-              <span className="h-2.5 w-2.5 animate-ping rounded-full bg-ice" />
-              Finding the songs on YouTube… {resolving!.done}/{resolving!.total}
+            <div className="relative mt-3 overflow-hidden rounded-md border border-blue/40 bg-blue/10 px-4 py-3">
+              <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-transparent via-blue/20 to-transparent" style={{ animation: "scan 1.4s linear infinite" }} />
+              <span className="relative font-mono text-xs font-medium uppercase tracking-[0.08em] text-blue">
+                Finding songs on YouTube · <span className="tnum">{resolving!.done}/{resolving!.total}</span>
+              </span>
             </div>
           )}
           {missing > 0 && !busy && (
-            <div className="mt-5 rounded-2xl border-2 border-white/12 px-5 py-4 text-white/65">
+            <div className="mt-3 rounded-md border border-line bg-panel px-4 py-3 text-sm text-mute">
               {missing} song{missing > 1 ? "s" : ""} couldn&apos;t be found on YouTube and will be skipped.
             </div>
           )}
 
-          <ol className="mt-6 space-y-2">
-            {songs.map((song, i) => {
-              const cue = cues[i];
-              const lang = LANG_BY_ID[song.lang];
-              const ok = !!cue;
-                      return (
-                <li
-                  key={song.id}
-                  draggable
-                  onDragStart={() => setDrag(i)}
-                  onDragOver={(e) => e.preventDefault()}
-                  onDrop={() => {
-                    if (drag !== null) move(drag, i);
-                    setDrag(null);
-                  }}
-                  onDragEnd={() => setDrag(null)}
-                  className="group flex items-center gap-3 rounded-2xl border-2 border-white/8 bg-panel px-4 py-3 transition hover:border-white/25 md:gap-5"
-                  style={{ opacity: ok ? (drag === i ? 0.4 : 1) : 0.4 }}
-                >
-                  <span className="w-8 shrink-0 text-right font-display text-3xl font-black text-white/25 tabular-nums">{i + 1}</span>
-                  <div className="min-w-0 flex-1">
-                    <div className="truncate font-display text-3xl font-black uppercase leading-tight">{song.title}</div>
-                    <div className="flex items-center gap-2 truncate text-sm text-white/55">
-                      <span className="h-2 w-2 shrink-0 rounded-full" style={{ background: song.custom ? "#fff" : lang?.color }} />
-                      <span className="truncate">{song.artist}</span>
-                      {!ok && <span className="text-hot">· not found</span>}
+          <div className="mt-6 overflow-hidden rounded-md border border-line bg-panel">
+            <div className="hidden grid-cols-[32px_minmax(0,1fr)_120px_64px_40px_112px] items-center gap-4 border-b border-line px-4 py-2.5 md:grid">
+              <Label className="text-faint">#</Label>
+              <Label className="text-faint">Track</Label>
+              <Label className="text-right text-faint">Peak</Label>
+              <Label className="text-right text-faint">BPM</Label>
+              <Label className="text-faint">Nrg</Label>
+              <span />
+            </div>
+            <ol className="divide-y divide-line">
+              {songs.map((song, i) => {
+                const cue = cues[i];
+                const lang = LANG_BY_ID[song.lang];
+                const ok = !!cue;
+                const color = song.custom ? "#ededea" : (lang?.color ?? "#ededea");
+                const peak = cue ? pickPeak(cue, answers.vibe) : null;
+                const smart = peak?.kind === "chorus" || peak?.kind === "manual";
+                return (
+                  <li
+                    key={song.id}
+                    draggable
+                    onDragStart={() => setDrag(i)}
+                    onDragOver={(e) => e.preventDefault()}
+                    onDrop={() => {
+                      if (drag !== null) move(drag, i);
+                      setDrag(null);
+                    }}
+                    onDragEnd={() => setDrag(null)}
+                    className="group grid grid-cols-[24px_minmax(0,1fr)_auto] items-center gap-3 px-4 py-2.5 transition hover:bg-panel2 md:grid-cols-[32px_minmax(0,1fr)_120px_64px_40px_112px] md:gap-4"
+                    style={{ opacity: ok ? (drag === i ? 0.4 : 1) : 0.4 }}
+                  >
+                    <span className="tnum font-mono text-xs text-faint">{String(i + 1).padStart(2, "0")}</span>
+                    <div className="flex min-w-0 items-center gap-3">
+                      <Cover id={cue?.yt[0]} color={color} className="h-10 w-10" />
+                      <div className="min-w-0">
+                        <div className="truncate font-semibold tracking-[-0.02em] md:text-lg">{song.title}</div>
+                        <div className="flex items-center gap-2 truncate text-sm text-mute">
+                          <span className="h-1.5 w-1.5 shrink-0 rounded-[1px]" style={{ background: color }} />
+                          <span className="truncate">{song.artist}</span>
+                          {!ok && <span className="text-signal">· not found</span>}
+                        </div>
+                      </div>
                     </div>
-                  </div>
-                  <div className="hidden shrink-0 flex-col items-end gap-1 md:flex">
-                    {cue &&
-                      (() => {
-                        const p = pickPeak(cue, answers.vibe);
-                        const smart = p.kind === "chorus" || p.kind === "manual";
-                        return (
-                          <span
-                            className={`rounded-md px-2 py-0.5 text-xs font-bold uppercase tracking-wider tabular-nums ${smart ? "bg-hot/15 text-hot" : "bg-white/5 text-white/40"}`}
-                            title={smart ? "The song's peak, found from its chorus" : "Estimated: this song isn't mapped yet"}
-                          >
-                            {smart ? "Peak" : "Auto"} {fmt(p.inS)}–{fmt(p.outS)}
-                          </span>
-                        );
-                      })()}
-                    {cue?.bpm ? <span className="text-xs font-bold tabular-nums text-white/40">{Math.round(cue.bpm)} BPM</span> : null}
-                  </div>
-                  <EnergyBars value={song.energy} />
-                  <div className="flex shrink-0 gap-1 opacity-50 transition group-hover:opacity-100">
-                    <Icon label="Move up" onClick={() => move(i, i - 1)}>↑</Icon>
-                    <Icon label="Move down" onClick={() => move(i, i + 1)}>↓</Icon>
-                    <Icon label={`Remove ${song.title}`} onClick={() => onChange(songs.filter((s) => s.id !== song.id))}>✕</Icon>
-                  </div>
-                </li>
-              );
-            })}
-          </ol>
+                    <span
+                      className={`tnum hidden text-right font-mono text-xs md:block ${smart ? "text-fg" : "text-faint"}`}
+                      title={smart ? "The song's peak, found from its chorus" : "Estimated: this song isn't mapped yet"}
+                    >
+                      {peak ? (
+                        <>
+                          {smart && <span className="mr-1.5 inline-block h-1.5 w-1.5 rounded-full bg-signal align-middle" />}
+                          {fmt(peak.inS)}–{fmt(peak.outS)}
+                        </>
+                      ) : (
+                        "—"
+                      )}
+                    </span>
+                    <span className="tnum hidden text-right font-mono text-xs text-mute md:block">{cue?.bpm ? Math.round(cue.bpm) : "—"}</span>
+                    <EnergyBars value={song.energy} className="max-md:hidden" />
+                    <div className="flex shrink-0 justify-end gap-1 opacity-60 transition group-hover:opacity-100">
+                      <Icon label="Move up" onClick={() => move(i, i - 1)}>↑</Icon>
+                      <Icon label="Move down" onClick={() => move(i, i + 1)}>↓</Icon>
+                      <Icon label={`Remove ${song.title}`} onClick={() => onChange(songs.filter((s) => s.id !== song.id))}>✕</Icon>
+                    </div>
+                  </li>
+                );
+              })}
+            </ol>
+          </div>
         </div>
       </div>
 
-      <div className="pointer-events-none fixed inset-x-0 bottom-0 z-30 bg-gradient-to-t from-void via-void/95 to-transparent px-5 pb-6 pt-16 md:px-10">
-        <div className="pointer-events-auto mx-auto max-w-6xl">
-          <PrimaryButton
-            size="xl"
-            className="w-full"
-            onClick={onStart}
-            disabled={playable.length === 0 || (busy && resolving!.done < Math.min(2, resolving!.total))}
-          >
+      <div className="fixed inset-x-0 bottom-0 z-30 border-t border-line bg-bg/95">
+        <div className="mx-auto flex w-full max-w-6xl items-center justify-between gap-4 px-5 py-4 md:px-10">
+          <div className="min-w-0">
+            <Label className="text-faint">Tonight</Label>
+            <div className="tnum mt-1 truncate text-sm font-semibold md:text-base">
+              {playable.length} songs · ~{minutes} min · {vibeLabel}
+            </div>
+          </div>
+          <PrimaryButton size="lg" onClick={onStart} disabled={startDisabled}>
             Start the party ▶
           </PrimaryButton>
         </div>
@@ -164,11 +198,13 @@ export function SetPreview({
   );
 }
 
-function Stat({ value, label, accent }: { value: string; label: string; accent?: boolean }) {
+function Stat({ value, label, accent, small }: { value: string; label: string; accent?: boolean; small?: boolean }) {
   return (
-    <div>
-      <div className={`font-display text-5xl font-black uppercase leading-none ${accent ? "text-hot" : "text-white"}`}>{value}</div>
-      <div className="mt-1 text-xs font-bold uppercase tracking-[0.25em] text-white/45">{label}</div>
+    <div className="border-line px-5 py-4 [&:not(:last-child)]:border-r max-sm:[&:nth-child(2)]:border-r-0 max-sm:[&:nth-child(-n+2)]:border-b">
+      <Label className="text-faint">{label}</Label>
+      <div className={`tnum mt-2 truncate font-semibold leading-none tracking-[-0.04em] ${small ? "pt-1 text-xl md:text-2xl" : "text-4xl md:text-5xl"} ${accent ? "text-signal" : "text-fg"}`}>
+        {value}
+      </div>
     </div>
   );
 }
@@ -179,7 +215,7 @@ function Icon({ label, onClick, children }: { label: string; onClick: () => void
       onClick={onClick}
       aria-label={label}
       title={label}
-      className="grid h-10 w-10 place-items-center rounded-xl border-2 border-white/12 text-white/70 hover:border-white/50 hover:text-white"
+      className="grid h-8 w-8 place-items-center rounded-[4px] border border-line2 text-sm text-mute transition hover:border-fg/50 hover:text-fg"
     >
       {children}
     </button>

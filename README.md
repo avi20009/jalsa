@@ -5,7 +5,7 @@ and the vibe, and JALSA plays the best part of every song, mixed on the beat.
 
 ### ▶ Try it now: **[dj.jalsa.workers.dev](https://dj.jalsa.workers.dev)**
 
-![JALSA home screen](docs/screenshots/1-home.png)
+![JALSA home screen](docs/screenshots/1-home.jpg)
 
 - 🎤 Every song starts at the good part
 - 🎧 Mixes on the beat, no gaps
@@ -33,17 +33,17 @@ Press **Ctrl + C** to stop. Next time, just run `npm run dev`.
 
 | Languages | Vibe | Settings |
 | --- | --- | --- |
-| ![Pick languages](docs/screenshots/2-languages.png) | ![Pick the vibe](docs/screenshots/3-vibe.png) | ![Settings](docs/screenshots/4-settings.png) |
+| ![Pick languages](docs/screenshots/2-languages.jpg) | ![Pick the vibe](docs/screenshots/3-vibe.jpg) | ![Settings](docs/screenshots/4-settings.jpg) |
 
 **2. Check the set.** Move, remove or add songs, then press **Start the party**.
 
-![Tonight's set](docs/screenshots/5-set.png)
+![Tonight's set](docs/screenshots/5-set.jpg)
 
 **3. Party!** 🪩
 
-![The party screen](docs/screenshots/6-party.png)
+![The party screen](docs/screenshots/6-party.jpg)
 
-<img src="docs/screenshots/8-phone.png" alt="JALSA on a phone" width="260">
+<img src="docs/screenshots/8-phone.jpg" alt="JALSA on a phone" width="260">
 
 | Key | What it does |
 | --- | --- |

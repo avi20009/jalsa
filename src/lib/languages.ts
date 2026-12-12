@@ -11,7 +11,7 @@ export const LANGUAGES: LanguageDef[] = [
   {
     id: "hindi",
     label: "Bollywood",
-    color: "#ff2e93",
+    color: "#ff4d8d",
     moods: [
       { id: "dance", label: "Dance floor" },
       { id: "retro", label: "Retro" },
@@ -23,7 +23,7 @@ export const LANGUAGES: LanguageDef[] = [
   {
     id: "punjabi",
     label: "Punjabi",
-    color: "#ffd23f",
+    color: "#ffc21a",
     moods: [
       { id: "party", label: "Party" },
       { id: "bhangra", label: "Bhangra" },
@@ -34,7 +34,7 @@ export const LANGUAGES: LanguageDef[] = [
   {
     id: "english",
     label: "English",
-    color: "#29e7ff",
+    color: "#4a7dff",
     moods: [
       { id: "pop", label: "Pop" },
       { id: "hiphop", label: "Hip-hop" },
@@ -45,7 +45,7 @@ export const LANGUAGES: LanguageDef[] = [
   {
     id: "south",
     label: "Tamil / Telugu",
-    color: "#7cff6b",
+    color: "#2fd48a",
     moods: [
       { id: "kuthu", label: "Kuthu" },
       { id: "mass", label: "Mass" },
@@ -55,13 +55,13 @@ export const LANGUAGES: LanguageDef[] = [
   {
     id: "desi",
     label: "Haryanvi / Bhojpuri",
-    color: "#ff8a3d",
+    color: "#c6f432",
     moods: [{ id: "desi", label: "Desi beats" }],
   },
   {
     id: "gujarati",
     label: "Garba / Gujarati",
-    color: "#b46bff",
+    color: "#22c5d9",
     moods: [{ id: "garba", label: "Garba & Dandiya" }],
   },
 ];

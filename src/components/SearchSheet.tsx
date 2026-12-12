@@ -111,15 +111,18 @@ export function SearchSheet({
   };
 
   return (
-    <div className="fixed inset-0 z-50 flex items-end justify-center bg-void/70 backdrop-blur-sm md:items-center" onClick={onClose}>
+    <div className="fixed inset-0 z-50 flex items-end justify-center bg-black/70 md:items-center" onClick={onClose}>
       <div
         role="dialog"
         aria-label="Add a song"
         onClick={(e) => e.stopPropagation()}
-        className="rise flex max-h-[88vh] w-full max-w-2xl flex-col overflow-hidden rounded-t-3xl border border-white/10 bg-panel shadow-2xl md:rounded-3xl"
+        className="rise flex max-h-[88vh] w-full max-w-2xl flex-col overflow-hidden rounded-t-lg border border-line2 bg-panel shadow-[0_40px_120px_-20px_rgba(0,0,0,0.9)] md:rounded-lg"
       >
-        <div className="flex items-center gap-3 border-b border-white/10 p-4">
-          <span className="text-2xl">🔎</span>
+        <div className="flex items-center gap-3 border-b border-line p-3 pl-4">
+          <svg viewBox="0 0 24 24" className="h-5 w-5 shrink-0 text-signal" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" aria-hidden>
+            <circle cx="11" cy="11" r="7" />
+            <path d="m20 20-3.5-3.5" />
+          </svg>
           <input
             ref={input}
             value={q}
@@ -128,20 +131,20 @@ export function SearchSheet({
               setError(null);
             }}
             placeholder={search === false ? "Paste a YouTube link, or search JALSA's list" : "Search any song, or paste a YouTube link"}
-            className="h-12 flex-1 bg-transparent text-lg text-white placeholder:text-white/35 focus:outline-none"
+            className="h-12 flex-1 bg-transparent text-lg font-medium text-fg placeholder:text-faint focus:outline-none"
           />
-          <button onClick={onClose} className="rounded-xl px-3 py-2 text-white/60 hover:text-white" aria-label="Close">
-            ✕
+          <button onClick={onClose} className="grid h-9 w-9 place-items-center rounded-[4px] border border-line2 font-mono text-[10px] text-mute transition hover:border-fg/50 hover:text-fg" aria-label="Close">
+            ESC
           </button>
         </div>
 
         <div className="scrollbar-thin flex-1 overflow-y-auto p-3">
           {search === false && (
-            <p className="mb-3 rounded-2xl bg-white/5 px-4 py-3 text-sm text-white/60">
+            <p className="mb-3 rounded-md border border-line bg-panel2 px-4 py-3 text-sm text-mute">
               YouTube search isn&apos;t set up yet (no API key), so you can paste YouTube links or pick from JALSA&apos;s list.
             </p>
           )}
-          {error && <p className="mb-3 rounded-2xl bg-hot/15 px-4 py-3 text-sm text-hot">{error}</p>}
+          {error && <p className="mb-3 rounded-md border border-signal/40 bg-signal/10 px-4 py-3 text-sm text-signal">{error}</p>}
 
           {local.length > 0 && (
             <>
@@ -176,10 +179,10 @@ export function SearchSheet({
           ))}
 
           {!busy && q.trim().length >= 3 && !local.length && !hits.length && !error && search && (
-            <p className="px-4 py-8 text-center text-white/50">Nothing found. Try the song name plus the singer.</p>
+            <p className="px-4 py-8 text-center text-mute">Nothing found. Try the song name plus the singer.</p>
           )}
           {q.trim().length < 2 && (
-            <p className="px-4 py-8 text-center text-white/40">Try “Tauba Tauba”, “Chogada”, or paste youtube.com/watch?v=…</p>
+            <p className="px-4 py-8 text-center text-faint">Try “Tauba Tauba”, “Chogada”, or paste youtube.com/watch?v=…</p>
           )}
         </div>
       </div>
@@ -188,7 +191,7 @@ export function SearchSheet({
 }
 
 function Label({ children }: { children: React.ReactNode }) {
-  return <div className="px-2 pb-2 pt-3 font-display text-[10px] uppercase tracking-[0.25em] text-white/40">{children}</div>;
+  return <div className="px-2 pb-2 pt-3 font-mono text-[10px] font-medium uppercase tracking-[0.08em] text-faint">{children}</div>;
 }
 
 function Row({
@@ -211,25 +214,25 @@ function Row({
   nextLabel: string;
 }) {
   return (
-    <div className="flex items-center gap-3 rounded-2xl px-2 py-2 hover:bg-white/5">
+    <div className="flex items-center gap-3 rounded-md px-2 py-2 transition hover:bg-panel2">
       {thumb ? (
         // eslint-disable-next-line @next/next/no-img-element
-        <img src={thumb} alt="" className="h-12 w-20 shrink-0 rounded-lg object-cover" />
+        <img src={thumb} alt="" className="h-11 w-[72px] shrink-0 rounded-[4px] object-cover" />
       ) : (
-        <span className="h-12 w-1.5 shrink-0 rounded-full" style={{ background: color }} />
+        <span className="grid h-11 w-[72px] shrink-0 place-items-center rounded-[4px] border border-line bg-panel2"><span className="h-2 w-2 rounded-[1px]" style={{ background: color }} /></span>
       )}
       <div className="min-w-0 flex-1">
-        <div className="truncate font-semibold">{title}</div>
-        <div className="truncate text-sm text-white/50">{sub}</div>
+        <div className="truncate font-semibold tracking-[-0.01em]">{title}</div>
+        <div className="truncate text-sm text-mute">{sub}</div>
       </div>
       {added ? (
-        <span className="px-3 text-sm font-bold text-ice">Added ✓</span>
+        <span className="px-3 font-mono text-[11px] font-medium uppercase tracking-[0.08em] text-green">Added ✓</span>
       ) : (
         <div className="flex shrink-0 gap-2">
-          <button onClick={onNext} className="rounded-xl bg-hot px-3 py-2 text-sm font-bold text-ink hover:brightness-110">
+          <button onClick={onNext} className="rounded-md bg-signal px-3 py-2 text-sm font-semibold text-ink transition hover:bg-[#ff7038]">
             {nextLabel}
           </button>
-          <button onClick={onEnd} className="rounded-xl border border-white/20 px-3 py-2 text-sm font-semibold text-white/80 hover:border-white/50">
+          <button onClick={onEnd} className="rounded-md border border-line2 px-3 py-2 text-sm font-semibold text-fg transition hover:border-fg/50">
             Add
           </button>
         </div>

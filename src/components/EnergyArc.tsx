@@ -39,17 +39,17 @@ export function EnergyArc({
       <svg viewBox={`0 0 ${W} ${H}`} preserveAspectRatio="none" className="absolute inset-0 h-full w-full">
         <defs>
           <linearGradient id={`${id}-fill`} x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0" stopColor="#ff2e93" stopOpacity="0.35" />
-            <stop offset="1" stopColor="#ff2e93" stopOpacity="0" />
+            <stop offset="0" stopColor="#ff5b1f" stopOpacity="0.22" />
+            <stop offset="1" stopColor="#ff5b1f" stopOpacity="0" />
           </linearGradient>
           <linearGradient id={`${id}-line`} x1="0" y1="0" x2="1" y2="0">
-            <stop offset="0" stopColor="#29e7ff" />
-            <stop offset="1" stopColor="#ff2e93" />
+            <stop offset="0" stopColor="#ff5b1f" />
+            <stop offset="1" stopColor="#ff5b1f" />
           </linearGradient>
         </defs>
         {!compact &&
           [1, 2, 3, 4, 5, 5.6].map((e) => (
-            <line key={e} x1={pad} x2={W - pad} y1={y(e)} y2={y(e)} stroke="rgb(255 255 255 / 0.06)" vectorEffect="non-scaling-stroke" />
+            <line key={e} x1={pad} x2={W - pad} y1={y(e)} y2={y(e)} stroke="rgb(255 255 255 / 0.05)" vectorEffect="non-scaling-stroke" />
           ))}
         <path d={area} fill={`url(#${id}-fill)`} />
         <path d={line} fill="none" stroke={`url(#${id}-line)`} strokeWidth={compact ? 2.5 : 3} vectorEffect="non-scaling-stroke" />
@@ -59,8 +59,8 @@ export function EnergyArc({
             x2={x(pos(current))}
             y1={0}
             y2={H}
-            stroke="#fff"
-            strokeOpacity="0.4"
+            stroke="#ededea"
+            strokeOpacity="0.45"
             strokeDasharray="3 5"
             vectorEffect="non-scaling-stroke"
           />
@@ -69,21 +69,21 @@ export function EnergyArc({
       {songs.map((s, i) => {
         const isNow = current === i;
         const past = current !== undefined && i < current;
-        const color = LANG_BY_ID[s.lang]?.color ?? "#fff";
+        const color = LANG_BY_ID[s.lang]?.color ?? "#ededea";
         const size = isNow ? 14 : compact ? 6 : 9;
         return (
           <span
             key={i}
             title={s.title}
-            className="absolute rounded-full"
+            className="absolute rounded-[2px]"
             style={{
               left: `${(x(pos(i)) / W) * 100}%`,
               top: `${(y(intensity(s, s.bpm ?? bpmFor(s.id))) / H) * 100}%`,
               width: size,
               height: size,
               transform: "translate(-50%, -50%)",
-              background: past ? "rgb(255 255 255 / 0.25)" : color,
-              boxShadow: isNow ? `0 0 0 5px ${color}40, 0 0 18px ${color}` : `0 0 0 2px #050505`,
+              background: past ? "#56565c" : color,
+              boxShadow: isNow ? `0 0 0 5px ${color}40, 0 0 18px ${color}` : `0 0 0 2px #111113`,
             }}
           />
         );
