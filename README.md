@@ -76,7 +76,7 @@ Keep your key private. `.env.local` never gets uploaded.
 - **Vibe:** every song gets an energy score, so the set rises or falls step by step.
 
 **Developers:** built with Next.js. Songs are in `src/data/catalog.ts`, and the mixer is in
-`src/lib/engine.ts`. Pull requests welcome!
+`src/lib/engine.ts`. Every push to `main` goes live on Cloudflare by itself. Pull requests welcome!
 
 ---
 
