@@ -3,7 +3,7 @@
 **The party plays itself.** A free auto-DJ for desi parties. Pick the languages
 and the vibe, and JALSA plays the best part of every song, mixed on the beat.
 
-### ▶ Try it now: **[jalsadj.vercel.app](https://jalsadj.vercel.app)**
+### ▶ Try it now: **[dj.jalsa.workers.dev](https://dj.jalsa.workers.dev)**
 
 ![JALSA home screen](docs/screenshots/1-home.png)
 
