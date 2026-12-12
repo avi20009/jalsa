@@ -15,7 +15,9 @@
     "resolve": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --env-file-if-exists=.env.local scripts/resolve.mts",
     "enrich": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --env-file-if-exists=.env.local scripts/enrich.mts",
     "audit": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/audit.mts",
-    "tempo": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/tempo.mts"
+    "tempo": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/tempo.mts",
+    "preview": "opennextjs-cloudflare build && opennextjs-cloudflare preview",
+    "deploy": "sh scripts/cf-deploy.sh"
   },
   "dependencies": {
     "next": "16.4.6",
@@ -23,6 +25,7 @@
     "react-dom": "19.3.0"
   },
   "devDependencies": {
+    "@opennextjs/cloudflare": "^1.21.0",
     "@tailwindcss/turbopack": "4.3.3",
     "@types/node": "^20",
     "@types/react": "^19",
@@ -30,6 +33,7 @@
     "eslint": "^9",
     "eslint-config-next": "16.4.6",
     "tailwindcss": "4.3.3",
-    "typescript": "^5"
+    "typescript": "^5",
+    "wrangler": "^4.173.1"
   }
 }
